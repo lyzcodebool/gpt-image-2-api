@@ -130,6 +130,30 @@ curl --location --request POST 'https://api.xgapi.top/v1/images/generations' \
 4. 尺寸必须满足四条限制规则，否则接口返回参数错误。
 <br>
 
-联系方式：
+# 联系方式
 <img width="184" height="188" alt="image" src="https://github.com/user-attachments/assets/78502534-886f-418c-9eaf-c01194b41d64" />
 <img width="184" height="188" alt="image" src="https://github.com/user-attachments/assets/05bd7e32-2587-43ea-981a-b1aff8031442" />
+
+# 效果展示
+
+> 生成一张 K-POP 女团第三张迷你专辑的概念海报，专辑名 ECLIPSE。所有人都穿黑色系造型，打光是侧逆光加柔焦，整体色调偏冷灰蓝，肢体、影子自然真实，脸部细节、发丝、饰品光泽、布料褶皱质感精致，每个人有不同的 pose 和表情。
+
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/a4763856-e6af-4b5c-a958-694574217ad9" />
+
+<br>
+
+> 生成一张超真实的城市街头群像照片，场景是夏夜十点的便利店门口，三到四个年轻人正在门口短暂停留聊天，有人拿着饮料，有人坐在店外塑料椅上，有人站着低头看手机。便利店的玻璃门和橱窗透出明亮白光，外面路边则是暖黄街灯和远处车灯。人物穿搭非常日常，包含 T 恤、衬衫、短裤、牛仔裤、运动鞋，不要网红穿搭感，脸部状态和体态都要像真实路人，不能每个人都过于精致。环境要有真实便利店元素，冰柜贴纸、促销海报、垃圾桶、门口地垫、玻璃倒影、路边共享单车、地面饮料瓶水珠。画面像摄影师在城市里拍到的一张非常真实的生活切片，重点测试多人自然互动、夜间便利店灯光、玻璃反射和普通人气质的还原能力。
+
+<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/926d2528-42f2-4ec6-bdc9-eaddb2d4ff48" />
+<br>
+
+> 以「77（猫的名字）X 肯德基」联名企划为主题，围绕同一只宠物（形象、花色等与上传图片绝对一致）生成一张联名海报。统一宠物形象与肯德基品牌识别（红白配色、经典 LOGO、餐厅场景等）的前提下，让小猫穿肯德基员工制服、带上肯德基员工帽子，佩戴工牌站在柜台前、兜售炸鸡、汉堡和套餐、与炸鸡桶、薯条、汽水等元素互动等。画面风格活泼、有趣、具有商业联名感，适合用于线上宣传与活动海报。然后自由的为这张海报添加合适的中文内容。
+
+> 更多案例：
+
+<img width="941" height="1672" alt="image" src="https://github.com/user-attachments/assets/ac43f067-7fb0-4963-b623-047d494fa3da" />
+<img width="1080" height="1350" alt="image" src="https://github.com/user-attachments/assets/924eb5c4-39a5-4322-8a8e-710dc41540a1" />
+<img width="864" height="1821" alt="image" src="https://github.com/user-attachments/assets/3859b53b-0dc7-486b-b0e0-763edff4082b" />
+<img width="1080" height="1441" alt="image" src="https://github.com/user-attachments/assets/fd564e05-0cbf-4438-bbd0-3d27a07dbaa7" />
+<img width="1080" height="1440" alt="image" src="https://github.com/user-attachments/assets/4e5c1607-e021-4e66-b30f-59ed25b86625" />
+
